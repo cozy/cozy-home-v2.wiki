@@ -24,3 +24,7 @@
 
     supervisor -x coffee -e coffee server.coffee
 
+### Work on frontend
+
+    cd client
+    brunch watch
