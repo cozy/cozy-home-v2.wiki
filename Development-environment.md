@@ -43,7 +43,7 @@ Don't forget to install supervisor
 
 Install brunch and download dependecies
 
-    npm install brunch@1.0.3 -g
+    npm install brunch -g
     cd client
     npm install
 
