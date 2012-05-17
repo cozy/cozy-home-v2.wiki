@@ -16,8 +16,8 @@ Run following commands (debian/ubuntu)
 
 Simply clone the repository and install dependencies:
  
-    git clone git@github.com:mycozycloud/cozy-notes.git
-    cd cozy-notes
+    git clone git@github.com:mycozycloud/cozy-home.git
+    cd cozy-home
     npm install
 
 Install Railways
