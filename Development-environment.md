@@ -1,16 +1,22 @@
 ### Requirements
 
 * NodeJS >= 0.6.0
-* MongoDB >= 2.0.0
+* CoudchDB >= 1.2.0
+* Cozy Data System 
+* Haibu >= 0.8.4
 
-### Get MongoDB
-    
-Run following commands (debian/ubuntu)
+### Database
 
-    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
-    echo "deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen" | sudo tee --append /etc/apt/sources.list
-    sudo apt-get update
-    sudo apt-get install mongodb-10gen
+Follow CouchdDB install instructions then clone Cozy Data System repository (+ npm install). Then starts data system with this command:
+
+    coffee server.coffee
+
+### Software manager
+
+Cozy Home uses Haibu to manage other applications
+
+    sudo npm install haibu -g
+    sudo haibu --coffee
 
 ### Get software 
 
