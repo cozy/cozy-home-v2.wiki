@@ -1,3 +1,5 @@
+**Deprecated**: you should go to https://cozy.io/en/hack/getting-started/
+
 ### Requirements
 
 * NodeJS >= 0.6.0
